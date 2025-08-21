@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Margin Keuntungan</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+        .container {
+            max-width: 800px;
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            height: 4px;
+            width: 50%;
+            background-color: #4ade80; /* Green color for profit theme */
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+
+    <!-- Main Container -->
+    <div class="container mx-auto bg-white rounded-xl shadow-lg p-6 sm:p-10 my-8">
+        
+        <!-- Header -->
+        <header class="text-center mb-10">
+            <h1 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-2">Materi Pembelajaran:</h1>
+            <h2 class="text-xl sm:text-2xl font-semibold text-green-600">Menghitung Margin Keuntungan</h2>
+            <p class="text-gray-500 mt-2 text-sm sm:text-base">Mata Pelajaran: Produk Kreatif dan Kewirausahaan</p>
+        </header>
+
+        <!-- Section 1: Pengertian Margin Keuntungan -->
+        <section class="mb-8">
+            <h3 class="text-2xl font-bold section-title">Apa Itu Margin Keuntungan?</h3>
+            <p class="text-gray-700 mb-4">
+                Setelah Anda tahu cara menghitung Harga Pokok Penjualan (HPP), langkah selanjutnya adalah menentukan harga jual yang bisa memberikan keuntungan. Keuntungan ini diukur menggunakan **Margin Keuntungan**.
+            </p>
+            <div class="bg-green-50 border-l-4 border-green-500 rounded-lg p-4 mb-4">
+                <p class="font-bold text-lg text-green-800">Definisi Margin Keuntungan</p>
+                <p class="text-green-700">Margin keuntungan adalah persentase keuntungan yang diperoleh dari setiap unit produk yang terjual. Ini menunjukkan seberapa efisien bisnis Anda dalam menghasilkan laba dari penjualan.</p>
+            </div>
+        </section>
+
+        <!-- Section 2: Manfaat Menghitung Margin Keuntungan -->
+        <section class="mb-8">
+            <h3 class="text-2xl font-bold section-title">Mengapa Margin Keuntungan Itu Penting?</h3>
+            <ul class="list-disc list-inside text-gray-700 space-y-2">
+                <li><strong class="text-gray-900">Menentukan Harga Jual:</strong> Membantu Anda menetapkan harga jual yang tidak hanya menutupi biaya, tapi juga memberikan laba yang diinginkan.</li>
+                <li><strong class="text-gray-900">Menganalisis Kinerja:</strong> Margin keuntungan yang tinggi menunjukkan bisnis yang sehat dan efisien.</li>
+                <li><strong class="text-gray-900">Perbandingan dengan Pesaing:</strong> Memungkinkan Anda membandingkan profitabilitas bisnis Anda dengan pesaing di industri yang sama.</li>
+                <li><strong class="text-gray-900">Mengambil Keputusan:</strong> Data margin keuntungan membantu Anda memutuskan produk mana yang paling menguntungkan untuk diprioritaskan.</li>
+            </ul>
+        </section>
+        
+        <!-- Section 3: Jenis-Jenis Margin -->
+        <section class="mb-8">
+            <h3 class="text-2xl font-bold section-title">Dua Jenis Margin Keuntungan</h3>
+            <p class="text-gray-700 mb-4">Ada dua jenis margin keuntungan yang umum dihitung:</p>
+            
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="bg-gray-100 p-4 rounded-lg shadow-sm">
+                    <p class="font-semibold text-lg text-green-700">1. Margin Laba Kotor (Gross Profit Margin)</p>
+                    <p class="text-sm text-gray-600 mt-1">Mengukur laba dari penjualan setelah dikurangi HPP (biaya langsung). <br> <strong class="text-gray-800">Rumus:</strong> (Laba Kotor / Penjualan Bersih) x 100%</p>
+                </div>
+                <div class="bg-gray-100 p-4 rounded-lg shadow-sm">
+                    <p class="font-semibold text-lg text-green-700">2. Margin Laba Bersih (Net Profit Margin)</p>
+                    <p class="text-sm text-gray-600 mt-1">Mengukur laba dari penjualan setelah dikurangi semua biaya (langsung & tidak langsung), seperti biaya pemasaran, gaji staf, dan sewa kantor. <br> <strong class="text-gray-800">Rumus:</strong> (Laba Bersih / Penjualan Bersih) x 100%</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Contoh Perhitungan -->
+        <section>
+            <h3 class="text-2xl font-bold section-title">Contoh Perhitungan Margin</h3>
+            <p class="text-gray-700 mb-4">
+                Mari kita gunakan contoh gantungan kunci dari materi sebelumnya.
+            </p>
+            <div class="bg-gray-50 rounded-lg p-6">
+                <h4 class="font-bold text-xl text-gray-800 mb-4">Data dari RAB & HPP:</h4>
+                <ul class="list-disc list-inside text-gray-700 space-y-1">
+                    <li>Total Biaya Produksi: Rp 290.000</li>
+                    <li>Jumlah Produk: 100 unit</li>
+                    <li>HPP Per Unit: Rp 2.900</li>
+                    <li>Misalkan harga jual per unit ditetapkan: <strong class="text-green-600">Rp 5.000</strong></li>
+                </ul>
+                <hr class="my-4">
+                <h4 class="font-bold text-xl text-gray-800 mb-2">1. Menghitung Laba Kotor Per Unit</h4>
+                <p class="font-semibold text-purple-700">Laba Kotor = Harga Jual - HPP</p>
+                <p class="text-lg text-purple-800 mb-4">Laba Kotor = Rp 5.000 - Rp 2.900 = <span class="font-bold">Rp 2.100</span></p>
+
+                <h4 class="font-bold text-xl text-gray-800 mb-2">2. Menghitung Margin Laba Kotor</h4>
+                <p class="font-semibold text-blue-700">Margin Laba Kotor = (Laba Kotor / Harga Jual) x 100%</p>
+                <p class="text-lg text-blue-800">Margin Laba Kotor = (Rp 2.100 / Rp 5.000) x 100% = <span class="font-bold">42%</span></p>
+                <p class="text-gray-700 mt-2">Ini berarti, 42% dari setiap penjualan adalah keuntungan kotor Anda.</p>
+            </div>
+            
+            <div class="bg-gray-50 rounded-lg p-6 mt-6">
+                <h4 class="font-bold text-xl text-gray-800 mb-4">Menghitung Laba Bersih dan Margin Bersih</h4>
+                <p class="text-gray-700 mb-4">
+                    Jika ada biaya operasional lain, seperti biaya pemasaran Rp 100.000 untuk 100 unit:
+                </p>
+                <p class="font-semibold text-orange-700">Laba Bersih = Laba Kotor Total - Biaya Operasional</p>
+                <ul class="list-disc list-inside text-gray-700 mb-4">
+                    <li>Laba Kotor Total = Laba Kotor Per Unit x Jumlah Produk = Rp 2.100 x 100 = Rp 210.000</li>
+                    <li>Laba Bersih = Rp 210.000 - Rp 100.000 = <span class="font-bold text-red-600">Rp 110.000</span></li>
+                </ul>
+                <p class="font-semibold text-blue-700">Margin Laba Bersih = (Laba Bersih / Total Penjualan) x 100%</p>
+                <ul class="list-disc list-inside text-gray-700 mb-4">
+                    <li>Total Penjualan = Harga Jual Per Unit x Jumlah Produk = Rp 5.000 x 100 = Rp 500.000</li>
+                    <li>Margin Laba Bersih = (Rp 110.000 / Rp 500.000) x 100% = <span class="font-bold text-green-800">22%</span></li>
+                </ul>
+                <p class="text-gray-700 mt-2">
+                    Ini menunjukkan bahwa setelah semua biaya dikurangi, 22% dari penjualan Anda adalah laba bersih.
+                </p>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
